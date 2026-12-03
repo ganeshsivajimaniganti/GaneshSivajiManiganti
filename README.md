@@ -1,96 +1,137 @@
-<h1 align="center">👋 Hey there, I'm <span style="color:#0078D7;">Ganesh Sivaji Maniganti</span></h1>
+<h1 align="center">👋 Hey there, I'm Ganesh Sivaji Maniganti</h1>
 
-<h3 align="center">💻 B.Tech CSE | Aspiring Full Stack Java Developer | Tech Enthusiast 🚀</h3>
+<h3 align="center">
+  🔐 Aspiring Cybersecurity Specialist | Linux | Python | Network Security
+</h3>
 
 <p align="center">
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-  <a href="mailto:ganeshmaniganti@example.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"></a>
-  <a href="https://www.linkedin.com/in/ganeshsivaji-maniganti"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
-  <a href="https://github.com/GaneshSivajiManiganti"><img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"></a>
+  <a href="https://www.linkedin.com/in/ganeshsivaji-maniganti">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
+  </a>
+  <a href="https://github.com/ganeshsivajimaniganti">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github">
+  </a>
 </p>
 
 ---
 
-### 🧠 About Me  
-🌱 Currently pursuing **B.Tech in Computer Science Engineering** at **NRI Institute of Technology**  
-💡 Passionate about **Java Development, Spring Boot, and Backend Engineering**  
-💬 Love learning **new technologies** and building **real-world projects**  
-🎯 Goal: To become a **Full Stack Java Developer**  
-  
+### 🧠 About Me
+
+- 🎓 B.Tech Graduate in Computer Science Engineering.
+- 🔐 Aspiring Cybersecurity Specialist.
+- 🐧 Learning Linux and exploring Kali Linux.
+- 🐍 Developing Python programming and scripting skills.
+- 🌐 Building knowledge in Networking and Network Security.
+- 🎯 Career Goal: To become a skilled Cybersecurity Professional.
+- 🚀 Currently seeking entry-level opportunities in Cybersecurity.
 
 ---
 
-### ⚙️ Tech Stack
+### ⚙️ Technical Skills
 
-#### 👨‍💻 Programming Languages  
+#### 🐧 Operating Systems
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,c,html,css,javascript" />
+  <img src="https://skillicons.dev/icons?i=linux,kali,windows" />
 </p>
 
-#### 🧩 Frameworks & Tools  
+#### 💻 Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,hibernate,maven,git,github,vscode,eclipse" />
+  <img src="https://skillicons.dev/icons?i=python,java,c" />
 </p>
 
-#### 🗄️ Database  
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" />  
-</p>
+#### 🌐 Networking & Cybersecurity
+
+- Networking Fundamentals
+- OSI & TCP/IP Models
+- IP Addressing and Ports
+- Network Security Fundamentals
+- Firewalls, IDS & IPS
+- Ethical Hacking Fundamentals
+- Vulnerability Assessment Basics
+
+#### 🛠️ Tools & Technologies
+
+- Kali Linux
+- Nmap
+- Metasploit Framework
+- Git & GitHub
+- VirtualBox / VMware
 
 ---
 
-### 🧰 Projects
+### 📚 Current Learning Journey
 
-#### 🚗 [Ramu Travels – Console Based Travel Booking System](https://github.com/GaneshSivajiManiganti/RamuTravels-JavaConsoleApp)
-A menu-driven travel booking system using **Core Java** and **JDBC**  
-- ✈️ User Sign-up, Login, and Account Lock after 5 failed attempts  
-- 📅 Journey planning, rescheduling, and fare calculation  
-- 💰 Weekend fare surge with GST  
-- ⚙️ Modular design with clean exception handling  
+Currently focusing on strengthening my cybersecurity fundamentals through theoretical learning and hands-on practice.
 
-
-### 🛍️ [Flipkart Clone – Responsive E-commerce Landing Page]( https://ganeshsivajimaniganti.github.io/FlipkartClone/)
-A Flipkart inspired e-commerce frontend built with HTML, CSS, and JavaScript.  
-- 🛒 Responsive landing page showcasing product categories with dynamic JSON data rendering  
-- 📦 Efficient product browsing experience with clean UI design  
-- 🔐 Independent Sign-In page featuring form validation for seamless authentication  
+| Area | Learning Focus |
+|---|---|
+| Linux | Commands, File Management, Permissions |
+| Networking | TCP/IP, OSI, Ports, Protocols |
+| Python | Programming & Security Scripting |
+| Ethical Hacking | Reconnaissance & Vulnerability Assessment |
+| Network Security | Firewalls, IDS, IPS |
+| Security Tools | Nmap, Metasploit |
 
 ---
 
+### 💻 Previous Development Projects
 
-### 🧩 My Learning & Interests
-📘 Solving problems on **LeetCode & HackerRank**  
-🧠 Exploring **Spring Boot, REST APIs, and Microservices**  
-🚀 Interested in **Full Stack Development (Java + React)**  
-🗣️ Improving communication through **IELTS preparation (target 7.5–8 band)**  
+#### 🚗 Ramu Travels – Java Booking System
+
+A console-based travel booking application developed using Core Java, JDBC and MySQL.
+
+- User Registration and Authentication
+- Account Locking after 5 Failed Login Attempts
+- Journey Planning and Rescheduling
+- Fare Calculation and GST
+
+#### 🛍️ Flipkart Clone – E-commerce Frontend
+
+A responsive e-commerce frontend developed using HTML, CSS and JavaScript.
+
+- Dynamic Product Rendering
+- Product Categories
+- Shopping Cart Functionality
+- Sign-in Form Validation
 
 ---
 
-### 📊 GitHub Stats & Activity
+### 🎯 Current Goals
+
+- Strengthen Linux and Networking Fundamentals.
+- Improve Python Programming for Cybersecurity.
+- Develop practical Ethical Hacking skills.
+- Explore Network Scanning and Vulnerability Assessment.
+- Build hands-on cybersecurity projects.
+- Prepare for entry-level Cybersecurity and SOC Analyst roles.
+
+---
+
+### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GaneshSivajiManiganti&show_icons=true&theme=tokyonight" alt="GitHub Stats" width="48%">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=GaneshSivajiManiganti&theme=tokyonight" alt="GitHub Streak" width="48%">
+  <img src="https://github-readme-stats.vercel.app/api?username=ganeshsivajimaniganti&show_icons=true&theme=tokyonight" width="48%">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=ganeshsivajimaniganti&theme=tokyonight" width="48%">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaneshSivajiManiganti&layout=compact&theme=tokyonight" alt="Top Languages" width="40%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganeshsivajimaniganti&layout=compact&theme=tokyonight">
 </p>
 
 ---
 
-### 🌐 Connect With Me  
-<p align="center">
-  <a href="mailto:ganeshmaniganti@example.com"><img src="https://img.icons8.com/color/48/000000/gmail--v1.png" width="40"/></a>
-  <a href="https://www.linkedin.com/in/ganeshsivaji-maniganti"><img src="https://img.icons8.com/color/48/000000/linkedin.png" width="40"/></a>
-  <a href="https://github.com/GaneshSivajiManiganti"><img src="https://img.icons8.com/ios-filled/50/000000/github.png" width="40"/></a>
-</p>
-
----
-
-<h3 align="center">✨ “Code, Learn, and Grow — Every Day is a New Opportunity.” ✨</h3>
+### 🌐 Connect With Me
 
 <p align="center">
-  <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" alt="snake animation">
+  <a href="https://www.linkedin.com/in/ganeshsivaji-maniganti">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
+  </a>
+  <a href="https://github.com/ganeshsivajimaniganti">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github">
+  </a>
 </p>
 
+<h3 align="center">
+  🔐 Learn Every Day | Practice Every Day | Secure the Digital World 🚀
+</h3>
